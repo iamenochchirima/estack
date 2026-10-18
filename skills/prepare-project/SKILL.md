@@ -60,6 +60,15 @@ Include the verified Stash project link/ID and Linear team/project links, then t
 > Keep only settled, maintained documentation in the repository. Small changes can go directly to `to-tickets`.
 > Saved research is reference material, not implementation approval. Update affected project documentation alongside code.
 
+Add or update a `Commit completed work` section in the project's `AGENTS.md`.
+Mirror it in another agent instruction file when that agent does not load `AGENTS.md`:
+
+> After each completed, coherent fix or update in a Git repository, create a local commit without waiting for a reminder or additional confirmation.
+> Use focused checks appropriate to the change and the user's verification preferences.
+> Include only files or hunks that belong to that work. Preserve unrelated edits, and never commit secrets or generated runtime state.
+> Do not present incomplete work as a completed fix. Report the commit hash, a short summary and relevant work left uncommitted; explain any commit blocker.
+> Pushing, opening a pull request, merging and releasing require their own authorization.
+
 Record that `e-mode` routes the work and `long-running-work` owns substantial implementation, Linear progress and checkpoints.
 Use available project verification skills for real user paths. Require a separate audit log only when explicitly needed.
 
@@ -84,6 +93,7 @@ Report any missing or unverifiable skill and mark skill setup incomplete until r
 ## 7. Verify the setup
 
 Check document links, instruction loading and skill discovery.
+Confirm that `AGENTS.md` contains the commit rule once and that any equivalent agent instructions agree.
 Verify Stash/Linear lookup and that the agent instructions contain the ongoing notes rule; do not create test notes or tickets just to check access.
 Run available install/build/test/start commands appropriate to the project, using a clean checkout or isolated state where practical.
 Verify one real user path when a runnable product exists. Clean up processes and scratch state created for verification.
